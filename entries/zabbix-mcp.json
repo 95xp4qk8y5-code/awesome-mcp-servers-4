@@ -1,0 +1,19 @@
+{
+  "name": "Zabbix MCP",
+  "url": "https://nks-hub.cz/reference/repo-zabbix-mcp",
+  "repository": "https://github.com/nks-hub/zabbix-mcp",
+  "description": "Lets AI assistants query Zabbix hosts, problems, triggers, items and metric history, and acknowledge events.",
+  "kind": "mcp_server",
+  "section": "analytics-monitoring",
+  "tags": [
+    "mcp",
+    "monitoring",
+    "metrics"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

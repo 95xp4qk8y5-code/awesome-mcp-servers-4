@@ -1,0 +1,21 @@
+{
+  "name": "Supabase MCP Server",
+  "url": "https://supabase.com/docs/guides/ai-tools/mcp",
+  "repository": "https://github.com/supabase/mcp",
+  "description": "Connects AI assistants to Supabase projects to manage tables, run SQL, apply migrations and fetch project configuration.",
+  "kind": "mcp_server",
+  "section": "databases",
+  "tags": [
+    "mcp",
+    "database",
+    "postgresql",
+    "sql"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "mcpEndpoint": "https://mcp.supabase.com/mcp"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Notion MCP Server",
+  "url": "https://github.com/makenotion/notion-mcp-server",
+  "repository": "https://github.com/makenotion/notion-mcp-server",
+  "description": "Self-hosted server that wraps the Notion API so agents can search, read, create and update pages, databases and comments in a workspace.",
+  "kind": "mcp_server",
+  "section": "productivity-communication",
+  "tags": [
+    "mcp",
+    "notes",
+    "documents"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

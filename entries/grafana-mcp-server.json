@@ -1,0 +1,20 @@
+{
+  "name": "Grafana MCP server",
+  "url": "https://github.com/grafana/mcp-grafana",
+  "repository": "https://github.com/grafana/mcp-grafana",
+  "description": "Gives AI assistants access to a Grafana instance: search dashboards, query Prometheus and Loki datasources, and work with alerts and incidents.",
+  "kind": "mcp_server",
+  "section": "analytics-monitoring",
+  "tags": [
+    "mcp",
+    "monitoring",
+    "observability",
+    "metrics"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

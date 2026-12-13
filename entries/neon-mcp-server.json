@@ -1,0 +1,21 @@
+{
+  "name": "Neon MCP Server",
+  "url": "https://neon.com/docs/ai/neon-mcp-server",
+  "repository": "https://github.com/neondatabase/mcp-server-neon",
+  "description": "Manages Neon serverless Postgres from an AI client: create projects and branches, run SQL and prepare schema migrations on a temporary branch.",
+  "kind": "mcp_server",
+  "section": "databases",
+  "tags": [
+    "mcp",
+    "database",
+    "postgresql",
+    "sql"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "mcpEndpoint": "https://mcp.neon.tech/mcp"
+}

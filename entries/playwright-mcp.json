@@ -1,0 +1,19 @@
+{
+  "name": "Playwright MCP",
+  "url": "https://playwright.dev/docs/getting-started-mcp",
+  "repository": "https://github.com/microsoft/playwright-mcp",
+  "description": "Drives a browser through Playwright using accessibility snapshots instead of screenshots, so agents can navigate, click and fill forms.",
+  "kind": "mcp_server",
+  "section": "browser-web",
+  "tags": [
+    "mcp",
+    "browser-automation",
+    "testing"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

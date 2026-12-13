@@ -1,0 +1,20 @@
+{
+  "name": "Terraform MCP Server",
+  "url": "https://developer.hashicorp.com/terraform/mcp-server",
+  "repository": "https://github.com/hashicorp/terraform-mcp-server",
+  "description": "Gives agents Terraform Registry data on providers, modules and policies, plus workspace management in HCP Terraform and Terraform Enterprise.",
+  "kind": "mcp_server",
+  "section": "cloud-infrastructure",
+  "tags": [
+    "mcp",
+    "infrastructure-as-code",
+    "cloud"
+  ],
+  "license": "MPL-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "mcpEndpoint": "https://mcp.terraform.io/mcp"
+}

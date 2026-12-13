@@ -1,0 +1,18 @@
+{
+  "name": "NKS-Web MCP",
+  "url": "https://nks-hub.cz/reference/repo-nksweb-mcp",
+  "repository": "https://github.com/nks-hub/nksweb-mcp",
+  "description": "Lets AI assistants manage pages, articles, news, users, redirects and analytics in the NKS-Web CMS across tenants.",
+  "kind": "mcp_server",
+  "section": "other",
+  "tags": [
+    "mcp",
+    "cms"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

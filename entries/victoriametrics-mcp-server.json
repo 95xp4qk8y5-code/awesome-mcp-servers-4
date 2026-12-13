@@ -1,0 +1,20 @@
+{
+  "name": "VictoriaMetrics MCP Server",
+  "url": "https://github.com/VictoriaMetrics/mcp-victoriametrics",
+  "repository": "https://github.com/VictoriaMetrics/mcp-victoriametrics",
+  "description": "Read-only access to a VictoriaMetrics instance for querying metrics, exploring labels and cardinality, and testing alerting and recording rules.",
+  "kind": "mcp_server",
+  "section": "analytics-monitoring",
+  "tags": [
+    "mcp",
+    "monitoring",
+    "metrics",
+    "observability"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

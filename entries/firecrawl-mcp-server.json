@@ -1,0 +1,20 @@
+{
+  "name": "Firecrawl MCP Server",
+  "url": "https://docs.firecrawl.dev/mcp-server",
+  "repository": "https://github.com/firecrawl/firecrawl-mcp-server",
+  "description": "Adds web scraping, crawling, site mapping and search to MCP clients through the Firecrawl API, returning pages as Markdown or structured data.",
+  "kind": "mcp_server",
+  "section": "browser-web",
+  "tags": [
+    "mcp",
+    "web-scraping",
+    "search"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "mcpEndpoint": "https://mcp.firecrawl.dev/v2/mcp"
+}

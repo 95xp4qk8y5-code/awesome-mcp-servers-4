@@ -1,0 +1,20 @@
+{
+  "name": "Stripe MCP Server",
+  "url": "https://docs.stripe.com/mcp",
+  "repository": "https://github.com/stripe/ai",
+  "description": "Lets AI agents call the Stripe API to manage customers, products, invoices, payment links and subscriptions and to search Stripe documentation.",
+  "kind": "mcp_server",
+  "section": "other",
+  "tags": [
+    "mcp",
+    "payments",
+    "api"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "mcpEndpoint": "https://mcp.stripe.com"
+}

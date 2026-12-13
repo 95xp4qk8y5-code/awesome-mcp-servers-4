@@ -1,0 +1,19 @@
+{
+  "name": "Docling MCP",
+  "url": "https://github.com/docling-project/docling-mcp",
+  "repository": "https://github.com/docling-project/docling-mcp",
+  "description": "Provides tools for converting PDFs and other documents into structured formats with the Docling library and for generating new documents.",
+  "kind": "mcp_server",
+  "section": "files-documents",
+  "tags": [
+    "mcp",
+    "documents",
+    "files"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

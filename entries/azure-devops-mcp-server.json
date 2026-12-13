@@ -1,0 +1,20 @@
+{
+  "name": "Azure DevOps MCP Server",
+  "url": "https://github.com/microsoft/azure-devops-mcp",
+  "repository": "https://github.com/microsoft/azure-devops-mcp",
+  "description": "Lets AI agents work with Azure DevOps projects: repositories, work items, builds, test plans and wikis.",
+  "kind": "mcp_server",
+  "section": "development",
+  "tags": [
+    "mcp",
+    "azure",
+    "git",
+    "devops"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

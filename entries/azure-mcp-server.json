@@ -1,0 +1,19 @@
+{
+  "name": "Azure MCP Server",
+  "url": "https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/",
+  "repository": "https://github.com/microsoft/mcp",
+  "description": "Connects AI agents to Azure services such as Storage, Cosmos DB, Key Vault, Monitor and Azure SQL using your Azure credentials.",
+  "kind": "mcp_server",
+  "section": "cloud-infrastructure",
+  "tags": [
+    "mcp",
+    "cloud",
+    "azure"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

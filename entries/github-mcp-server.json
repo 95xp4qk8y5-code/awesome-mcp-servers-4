@@ -1,0 +1,20 @@
+{
+  "name": "GitHub MCP Server",
+  "url": "https://github.com/github/github-mcp-server",
+  "repository": "https://github.com/github/github-mcp-server",
+  "description": "Gives AI agents access to GitHub repositories, issues, pull requests, Actions runs and code security alerts through the GitHub API.",
+  "kind": "mcp_server",
+  "section": "development",
+  "tags": [
+    "mcp",
+    "github",
+    "git"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "mcpEndpoint": "https://api.githubcopilot.com/mcp/"
+}

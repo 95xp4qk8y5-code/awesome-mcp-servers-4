@@ -1,0 +1,18 @@
+{
+  "name": "Rybbit MCP",
+  "url": "https://nks-hub.cz/reference/repo-rybbit-mcp",
+  "repository": "https://github.com/nks-hub/rybbit-mcp",
+  "description": "Lets MCP clients query Rybbit Analytics for traffic statistics, sessions, users, errors, funnels, goals and performance metrics.",
+  "kind": "mcp_server",
+  "section": "analytics-monitoring",
+  "tags": [
+    "mcp",
+    "analytics"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

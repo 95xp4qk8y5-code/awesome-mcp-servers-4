@@ -1,0 +1,19 @@
+{
+  "name": "Open Source MCP Servers for AWS",
+  "url": "https://awslabs.github.io/mcp/",
+  "repository": "https://github.com/awslabs/mcp",
+  "description": "Collection of MCP servers from AWS Labs covering AWS documentation, infrastructure as code, cost analysis, databases and other AWS services.",
+  "kind": "mcp_server",
+  "section": "cloud-infrastructure",
+  "tags": [
+    "mcp",
+    "cloud",
+    "aws"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

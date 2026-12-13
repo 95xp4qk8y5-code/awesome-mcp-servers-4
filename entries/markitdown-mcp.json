@@ -1,0 +1,20 @@
+{
+  "name": "MarkItDown-MCP",
+  "url": "https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp",
+  "repository": "https://github.com/microsoft/markitdown",
+  "description": "Converts PDF, Word, Excel, PowerPoint and other files to Markdown for local agents through a single convert_to_markdown tool.",
+  "kind": "mcp_server",
+  "section": "files-documents",
+  "tags": [
+    "mcp",
+    "documents",
+    "markdown",
+    "files"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

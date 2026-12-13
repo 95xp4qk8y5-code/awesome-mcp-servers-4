@@ -1,0 +1,15 @@
+{
+  "name": "Cloudflare MCP Server",
+  "url": "https://github.com/cloudflare/mcp",
+  "repository": "https://github.com/cloudflare/mcp",
+  "description": "Covers the whole Cloudflare API with three tools that let agents search the documentation and API specification and run calls as code.",
+  "kind": "mcp_server",
+  "section": "cloud-infrastructure",
+  "tags": [
+    "mcp",
+    "cloud",
+    "api"
+  ],
+  "license": "Apache-2.0",
+  "mcpEndpoint": "https://mcp.cloudflare.com/mcp"
+}

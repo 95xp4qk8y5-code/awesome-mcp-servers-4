@@ -1,0 +1,19 @@
+{
+  "name": "Todoist MCP Server",
+  "url": "https://github.com/todoist/todoist-mcp",
+  "repository": "https://github.com/todoist/todoist-mcp",
+  "description": "Tools that let AI agents read and modify a Todoist account on the user's behalf, usable as an MCP server or imported into other projects.",
+  "kind": "mcp_server",
+  "section": "productivity-communication",
+  "tags": [
+    "mcp",
+    "task-management"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "mcpEndpoint": "https://ai.todoist.net/mcp"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "MCP Toolbox for Databases",
+  "url": "https://mcp-toolbox.dev/",
+  "repository": "https://github.com/googleapis/mcp-toolbox",
+  "description": "MCP server from Google that exposes databases such as PostgreSQL, MySQL, BigQuery and Spanner to agents as tools defined in a configuration file.",
+  "kind": "mcp_server",
+  "section": "databases",
+  "tags": [
+    "mcp",
+    "database",
+    "sql",
+    "postgresql"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

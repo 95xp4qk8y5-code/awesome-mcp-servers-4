@@ -1,0 +1,19 @@
+{
+  "name": "MongoDB MCP Server",
+  "url": "https://www.mongodb.com/docs/mcp-server/",
+  "repository": "https://github.com/mongodb-js/mongodb-mcp-server",
+  "description": "Connects AI clients to MongoDB deployments and Atlas clusters to query collections, inspect schemas and manage Atlas resources.",
+  "kind": "mcp_server",
+  "section": "databases",
+  "tags": [
+    "mcp",
+    "database",
+    "mongodb"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}
