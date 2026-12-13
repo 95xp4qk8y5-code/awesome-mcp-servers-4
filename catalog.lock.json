@@ -1,1 +1,102 @@
-{}
+{
+  "aws-mcp-servers": {
+    "id": 109,
+    "url": "https://katalog.nks-hub.cz/en/entries/open-source-mcp-servers-for-aws"
+  },
+  "azure-devops-mcp-server": {
+    "id": 110,
+    "url": "https://katalog.nks-hub.cz/en/entries/azure-devops-mcp-server"
+  },
+  "azure-mcp-server": {
+    "id": 111,
+    "url": "https://katalog.nks-hub.cz/en/entries/azure-mcp-server"
+  },
+  "chrome-devtools-mcp": {
+    "id": 112,
+    "url": "https://katalog.nks-hub.cz/en/entries/chrome-devtools-mcp"
+  },
+  "cloudflare-mcp-server": {
+    "id": 113,
+    "url": "https://katalog.nks-hub.cz/en/entries/cloudflare-mcp-server"
+  },
+  "context7": {
+    "id": 114,
+    "url": "https://katalog.nks-hub.cz/en/entries/context7"
+  },
+  "docling-mcp": {
+    "id": 115,
+    "url": "https://katalog.nks-hub.cz/en/entries/docling-mcp"
+  },
+  "firecrawl-mcp-server": {
+    "id": 116,
+    "url": "https://katalog.nks-hub.cz/en/entries/firecrawl-mcp-server"
+  },
+  "github-mcp-server": {
+    "id": 117,
+    "url": "https://katalog.nks-hub.cz/en/entries/github-mcp-server"
+  },
+  "grafana-mcp-server": {
+    "id": 118,
+    "url": "https://katalog.nks-hub.cz/en/entries/grafana-mcp-server"
+  },
+  "markitdown-mcp": {
+    "id": 119,
+    "url": "https://katalog.nks-hub.cz/en/entries/markitdown-mcp"
+  },
+  "mcp-toolbox-for-databases": {
+    "id": 120,
+    "url": "https://katalog.nks-hub.cz/en/entries/mcp-toolbox-for-databases"
+  },
+  "mongodb-mcp-server": {
+    "id": 121,
+    "url": "https://katalog.nks-hub.cz/en/entries/mongodb-mcp-server"
+  },
+  "neon-mcp-server": {
+    "id": 122,
+    "url": "https://katalog.nks-hub.cz/en/entries/neon-mcp-server"
+  },
+  "nks-osticket-mcp": {
+    "id": 123,
+    "url": "https://katalog.nks-hub.cz/en/entries/nks-osticket-mcp"
+  },
+  "nksweb-mcp": {
+    "id": 124,
+    "url": "https://katalog.nks-hub.cz/en/entries/nks-web-mcp"
+  },
+  "notion-mcp-server": {
+    "id": 125,
+    "url": "https://katalog.nks-hub.cz/en/entries/notion-mcp-server"
+  },
+  "playwright-mcp": {
+    "id": 126,
+    "url": "https://katalog.nks-hub.cz/en/entries/playwright-mcp"
+  },
+  "rybbit-mcp": {
+    "id": 127,
+    "url": "https://katalog.nks-hub.cz/en/entries/rybbit-mcp"
+  },
+  "stripe-mcp-server": {
+    "id": 128,
+    "url": "https://katalog.nks-hub.cz/en/entries/stripe-mcp-server"
+  },
+  "supabase-mcp-server": {
+    "id": 129,
+    "url": "https://katalog.nks-hub.cz/en/entries/supabase-mcp-server"
+  },
+  "terraform-mcp-server": {
+    "id": 130,
+    "url": "https://katalog.nks-hub.cz/en/entries/terraform-mcp-server"
+  },
+  "todoist-mcp-server": {
+    "id": 131,
+    "url": "https://katalog.nks-hub.cz/en/entries/todoist-mcp-server"
+  },
+  "victoriametrics-mcp-server": {
+    "id": 132,
+    "url": "https://katalog.nks-hub.cz/en/entries/victoriametrics-mcp-server"
+  },
+  "zabbix-mcp": {
+    "id": 133,
+    "url": "https://katalog.nks-hub.cz/en/entries/zabbix-mcp"
+  }
+}
