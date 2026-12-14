@@ -21,7 +21,11 @@
   "images": [
     {
       "file": "tools.webp",
-      "alt": "Terminal with the names of the 49 tools of the server"
+      "alt": {
+        "en": "Terminal with the names of the 49 tools of the server",
+        "cs": "Terminál s názvy 49 nástrojů serveru",
+        "sk": "Terminál s názvami 49 nástrojov servera"
+      }
     }
   ]
 }
