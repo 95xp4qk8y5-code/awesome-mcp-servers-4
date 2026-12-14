@@ -17,5 +17,11 @@
     "linux"
   ],
   "mcpPackage": "npx @nks-hub/rybbit-mcp",
-  "mcpRelation": "community"
+  "mcpRelation": "community",
+  "images": [
+    {
+      "file": "tools.webp",
+      "alt": "Terminal with the names of the 43 tools of the server"
+    }
+  ]
 }
