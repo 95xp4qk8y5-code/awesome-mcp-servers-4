@@ -6,7 +6,6 @@
   "kind": "mcp_server",
   "section": "analytics-monitoring",
   "tags": [
-    "mcp",
     "monitoring",
     "metrics",
     "logging",
@@ -17,5 +16,7 @@
     "windows",
     "macos",
     "linux"
-  ]
+  ],
+  "mcpPackage": "uvx mcp-grafana",
+  "mcpRelation": "official"
 }

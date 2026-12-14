@@ -6,7 +6,6 @@
   "kind": "mcp_server",
   "section": "databases",
   "tags": [
-    "mcp",
     "database",
     "sql",
     "postgresql",
@@ -17,5 +16,7 @@
     "windows",
     "macos",
     "linux"
-  ]
+  ],
+  "mcpPackage": "npx @toolbox-sdk/server",
+  "mcpRelation": "official"
 }

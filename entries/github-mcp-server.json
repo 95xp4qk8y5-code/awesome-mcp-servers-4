@@ -6,7 +6,6 @@
   "kind": "mcp_server",
   "section": "development",
   "tags": [
-    "mcp",
     "github",
     "git",
     "ci-cd",
@@ -18,5 +17,7 @@
     "macos",
     "linux"
   ],
-  "mcpEndpoint": "https://api.githubcopilot.com/mcp/"
+  "mcpEndpoint": "https://api.githubcopilot.com/mcp/",
+  "mcpPackage": "docker run -i --rm ghcr.io/github/github-mcp-server",
+  "mcpRelation": "official"
 }

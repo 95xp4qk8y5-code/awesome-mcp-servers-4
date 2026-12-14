@@ -6,7 +6,6 @@
   "kind": "mcp_server",
   "section": "productivity-communication",
   "tags": [
-    "mcp",
     "notes",
     "documents",
     "knowledge-management"
@@ -16,5 +15,7 @@
     "windows",
     "macos",
     "linux"
-  ]
+  ],
+  "mcpPackage": "npx @notionhq/notion-mcp-server",
+  "mcpRelation": "official"
 }

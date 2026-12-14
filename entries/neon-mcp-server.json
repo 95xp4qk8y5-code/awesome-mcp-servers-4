@@ -6,7 +6,6 @@
   "kind": "mcp_server",
   "section": "databases",
   "tags": [
-    "mcp",
     "database",
     "postgresql",
     "sql",
@@ -18,5 +17,6 @@
     "macos",
     "linux"
   ],
-  "mcpEndpoint": "https://mcp.neon.tech/mcp"
+  "mcpEndpoint": "https://mcp.neon.tech/mcp",
+  "mcpRelation": "official"
 }

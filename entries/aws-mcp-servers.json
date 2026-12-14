@@ -6,7 +6,6 @@
   "kind": "mcp_server",
   "section": "cloud-infrastructure",
   "tags": [
-    "mcp",
     "aws",
     "cloud",
     "infrastructure-as-code"
@@ -16,5 +15,7 @@
     "windows",
     "macos",
     "linux"
-  ]
+  ],
+  "mcpPackage": "uvx awslabs.aws-documentation-mcp-server@latest",
+  "mcpRelation": "official"
 }

@@ -6,10 +6,10 @@
   "kind": "mcp_server",
   "section": "cloud-infrastructure",
   "tags": [
-    "mcp",
     "cloudflare",
     "cloud"
   ],
   "license": "Apache-2.0",
-  "mcpEndpoint": "https://mcp.cloudflare.com/mcp"
+  "mcpEndpoint": "https://mcp.cloudflare.com/mcp",
+  "mcpRelation": "official"
 }

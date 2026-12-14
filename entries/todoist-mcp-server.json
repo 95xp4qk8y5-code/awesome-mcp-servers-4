@@ -6,8 +6,8 @@
   "kind": "mcp_server",
   "section": "productivity-communication",
   "tags": [
-    "mcp",
-    "task-management"
+    "task-management",
+    "typescript"
   ],
   "license": "MIT",
   "platforms": [
@@ -15,5 +15,7 @@
     "macos",
     "linux"
   ],
-  "mcpEndpoint": "https://ai.todoist.net/mcp"
+  "mcpEndpoint": "https://ai.todoist.net/mcp",
+  "mcpPackage": "npx -p @todoist/mcp todoist-mcp",
+  "mcpRelation": "official"
 }

@@ -6,7 +6,6 @@
   "kind": "mcp_server",
   "section": "files-documents",
   "tags": [
-    "mcp",
     "documents",
     "pdf",
     "markdown",
@@ -17,5 +16,7 @@
     "windows",
     "macos",
     "linux"
-  ]
+  ],
+  "mcpPackage": "uvx --from docling-mcp docling-mcp-server",
+  "mcpRelation": "official"
 }

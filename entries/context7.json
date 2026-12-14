@@ -6,8 +6,8 @@
   "kind": "mcp_server",
   "section": "development",
   "tags": [
-    "mcp",
-    "documentation"
+    "documentation",
+    "llm"
   ],
   "license": "MIT",
   "platforms": [
@@ -15,5 +15,7 @@
     "macos",
     "linux"
   ],
-  "mcpEndpoint": "https://mcp.context7.com/mcp"
+  "mcpEndpoint": "https://mcp.context7.com/mcp",
+  "mcpPackage": "npx @upstash/context7-mcp",
+  "mcpRelation": "official"
 }

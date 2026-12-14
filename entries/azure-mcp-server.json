@@ -6,7 +6,6 @@
   "kind": "mcp_server",
   "section": "cloud-infrastructure",
   "tags": [
-    "mcp",
     "azure",
     "cloud",
     "database"
@@ -16,5 +15,7 @@
     "windows",
     "macos",
     "linux"
-  ]
+  ],
+  "mcpPackage": "npx @azure/mcp@latest server start",
+  "mcpRelation": "official"
 }

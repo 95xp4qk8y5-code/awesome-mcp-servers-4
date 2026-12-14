@@ -6,7 +6,6 @@
   "kind": "mcp_server",
   "section": "business-content",
   "tags": [
-    "mcp",
     "cms",
     "web-analytics",
     "czech"
@@ -16,5 +15,7 @@
     "windows",
     "macos",
     "linux"
-  ]
+  ],
+  "mcpPackage": "npx @nks-hub/nksweb-mcp",
+  "mcpRelation": "official"
 }

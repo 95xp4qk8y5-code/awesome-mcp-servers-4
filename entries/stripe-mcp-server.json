@@ -6,7 +6,6 @@
   "kind": "mcp_server",
   "section": "business-content",
   "tags": [
-    "mcp",
     "payments",
     "invoicing",
     "finance"
@@ -17,5 +16,6 @@
     "macos",
     "linux"
   ],
-  "mcpEndpoint": "https://mcp.stripe.com"
+  "mcpEndpoint": "https://mcp.stripe.com",
+  "mcpRelation": "official"
 }

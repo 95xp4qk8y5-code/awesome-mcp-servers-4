@@ -6,7 +6,6 @@
   "kind": "mcp_server",
   "section": "databases",
   "tags": [
-    "mcp",
     "database",
     "postgresql",
     "sql",
@@ -18,5 +17,6 @@
     "macos",
     "linux"
   ],
-  "mcpEndpoint": "https://mcp.supabase.com/mcp"
+  "mcpEndpoint": "https://mcp.supabase.com/mcp",
+  "mcpRelation": "official"
 }

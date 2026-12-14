@@ -6,7 +6,6 @@
   "kind": "mcp_server",
   "section": "analytics-monitoring",
   "tags": [
-    "mcp",
     "web-analytics",
     "rybbit",
     "czech"
@@ -16,5 +15,7 @@
     "windows",
     "macos",
     "linux"
-  ]
+  ],
+  "mcpPackage": "npx @nks-hub/rybbit-mcp",
+  "mcpRelation": "community"
 }

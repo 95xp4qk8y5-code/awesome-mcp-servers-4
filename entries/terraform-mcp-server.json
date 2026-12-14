@@ -6,7 +6,6 @@
   "kind": "mcp_server",
   "section": "cloud-infrastructure",
   "tags": [
-    "mcp",
     "infrastructure-as-code",
     "cloud",
     "documentation"
@@ -17,5 +16,7 @@
     "macos",
     "linux"
   ],
-  "mcpEndpoint": "https://mcp.terraform.io/mcp"
+  "mcpEndpoint": "https://mcp.terraform.io/mcp",
+  "mcpPackage": "docker run -i --rm hashicorp/terraform-mcp-server",
+  "mcpRelation": "official"
 }

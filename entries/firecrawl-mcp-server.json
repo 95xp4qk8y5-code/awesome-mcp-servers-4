@@ -6,7 +6,6 @@
   "kind": "mcp_server",
   "section": "browser-web",
   "tags": [
-    "mcp",
     "web-scraping",
     "search",
     "markdown"
@@ -17,5 +16,7 @@
     "macos",
     "linux"
   ],
-  "mcpEndpoint": "https://mcp.firecrawl.dev/v2/mcp"
+  "mcpEndpoint": "https://mcp.firecrawl.dev/v2/mcp",
+  "mcpPackage": "npx firecrawl-mcp@latest",
+  "mcpRelation": "official"
 }
