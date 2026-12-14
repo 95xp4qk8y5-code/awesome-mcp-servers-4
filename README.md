@@ -1,4 +1,4 @@
-# Awesome MCP Servers
+# Awesome MCP Servers [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > Open-source Model Context Protocol servers, grouped by what they give an AI client access to.
 
@@ -16,8 +16,6 @@ Servers that implement the Model Context Protocol, have a public source reposito
 - [Productivity and communication](#productivity-and-communication)
 - [Cloud and infrastructure](#cloud-and-infrastructure)
 - [Payments and content](#payments-and-content)
-- [Contributing](#contributing)
-- [License](#license)
 
 ## Development and repositories
 
@@ -91,6 +89,4 @@ This README is generated after every merge, so changes made to it by hand are ov
 
 Every entry is also published in the [NKS Hub catalog](https://katalog.nks-hub.cz), and each project name above links to its catalog page.
 
-## License
-
-[CC0 1.0 Universal](LICENSE). The list data is dedicated to the public domain. The icons in `icons/` belong to their projects; CC0 does not cover them.
+The list data is dedicated to the public domain under CC0 1.0. Icons and images belong to their projects; CC0 does not cover them.
