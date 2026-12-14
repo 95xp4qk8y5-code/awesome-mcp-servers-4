@@ -9,7 +9,8 @@
     "mcp",
     "azure",
     "git",
-    "devops"
+    "ci-cd",
+    "issue-tracking"
   ],
   "license": "MIT",
   "platforms": [

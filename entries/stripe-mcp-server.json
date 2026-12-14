@@ -4,11 +4,12 @@
   "repository": "https://github.com/stripe/ai",
   "description": "Lets AI agents call the Stripe API to manage customers, products, invoices, payment links and subscriptions and to search Stripe documentation.",
   "kind": "mcp_server",
-  "section": "other",
+  "section": "business-content",
   "tags": [
     "mcp",
     "payments",
-    "api"
+    "invoicing",
+    "finance"
   ],
   "license": "MIT",
   "platforms": [

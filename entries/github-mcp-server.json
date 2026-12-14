@@ -8,7 +8,9 @@
   "tags": [
     "mcp",
     "github",
-    "git"
+    "git",
+    "ci-cd",
+    "issue-tracking"
   ],
   "license": "MIT",
   "platforms": [

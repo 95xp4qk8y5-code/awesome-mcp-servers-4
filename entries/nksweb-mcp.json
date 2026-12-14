@@ -4,10 +4,12 @@
   "repository": "https://github.com/nks-hub/nksweb-mcp",
   "description": "Lets AI assistants manage pages, articles, news, users, redirects and analytics in the NKS-Web CMS across tenants.",
   "kind": "mcp_server",
-  "section": "other",
+  "section": "business-content",
   "tags": [
     "mcp",
-    "cms"
+    "cms",
+    "web-analytics",
+    "czech"
   ],
   "license": "MIT",
   "platforms": [

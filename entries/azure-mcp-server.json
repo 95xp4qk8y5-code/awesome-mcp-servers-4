@@ -7,8 +7,9 @@
   "section": "cloud-infrastructure",
   "tags": [
     "mcp",
+    "azure",
     "cloud",
-    "azure"
+    "database"
   ],
   "license": "MIT",
   "platforms": [

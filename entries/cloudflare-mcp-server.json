@@ -7,8 +7,8 @@
   "section": "cloud-infrastructure",
   "tags": [
     "mcp",
-    "cloud",
-    "api"
+    "cloudflare",
+    "cloud"
   ],
   "license": "Apache-2.0",
   "mcpEndpoint": "https://mcp.cloudflare.com/mcp"

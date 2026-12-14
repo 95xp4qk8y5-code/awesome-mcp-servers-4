@@ -8,7 +8,8 @@
   "tags": [
     "mcp",
     "infrastructure-as-code",
-    "cloud"
+    "cloud",
+    "documentation"
   ],
   "license": "MPL-2.0",
   "platforms": [

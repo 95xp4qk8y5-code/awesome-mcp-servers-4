@@ -3,47 +3,55 @@
   "tagline": "Open-source Model Context Protocol servers, grouped by what they give an AI client access to.",
   "scope": "Servers that implement the Model Context Protocol, have a public source repository under an open-source licence and had a commit in the last 18 months. Reference servers, servers published by the vendor of the service and community servers are all accepted. Not included: closed-source or source-available servers, hosted endpoints without public source, archived repositories, MCP clients, SDKs and frameworks. A repository appears once, so a monorepo is one entry.",
   "requiresOpenSource": true,
-  "catalogCategory": "cat_development",
+  "catalogCategory": "cat_ai",
   "sections": [
     {
       "id": "development",
       "title": "Development and repositories",
-      "description": "Source hosting, issue tracking, CI and library documentation."
+      "description": "Source hosting, issue tracking, CI and library documentation.",
+      "catalogCategory": "cat_ai_mcp_development"
     },
     {
       "id": "databases",
       "title": "Databases",
-      "description": "Query and manage relational and document databases."
+      "description": "Query and manage relational and document databases.",
+      "catalogCategory": "cat_ai_mcp_data"
     },
     {
       "id": "browser-web",
       "title": "Browser and web",
-      "description": "Browser automation, page debugging, scraping and web search."
+      "description": "Browser automation, page debugging, scraping and web search.",
+      "catalogCategory": "cat_ai_mcp_development"
     },
     {
       "id": "files-documents",
       "title": "Files and documents",
-      "description": "Read and convert local files and office documents."
+      "description": "Read and convert local files and office documents.",
+      "catalogCategory": "cat_ai_mcp_work"
     },
     {
       "id": "analytics-monitoring",
       "title": "Analytics and monitoring",
-      "description": "Web analytics, metrics, dashboards and alerts."
+      "description": "Web analytics, metrics, dashboards and alerts.",
+      "catalogCategory": "cat_ai_mcp_monitoring"
     },
     {
       "id": "productivity-communication",
       "title": "Productivity and communication",
-      "description": "Notes, tasks and customer support."
+      "description": "Notes, tasks and customer support.",
+      "catalogCategory": "cat_ai_mcp_work"
     },
     {
       "id": "cloud-infrastructure",
       "title": "Cloud and infrastructure",
-      "description": "Cloud provider APIs and infrastructure as code."
+      "description": "Cloud provider APIs and infrastructure as code.",
+      "catalogCategory": "cat_ai_mcp_data"
     },
     {
-      "id": "other",
-      "title": "Other",
-      "description": "Payments, content management and servers that fit no other section."
+      "id": "business-content",
+      "title": "Payments and content",
+      "description": "Payments and content management systems.",
+      "catalogCategory": "cat_ai_mcp_work"
     }
   ]
 }

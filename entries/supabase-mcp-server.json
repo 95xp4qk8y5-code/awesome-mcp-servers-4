@@ -9,7 +9,8 @@
     "mcp",
     "database",
     "postgresql",
-    "sql"
+    "sql",
+    "migration"
   ],
   "license": "Apache-2.0",
   "platforms": [

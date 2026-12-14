@@ -8,8 +8,9 @@
   "tags": [
     "mcp",
     "monitoring",
-    "observability",
-    "metrics"
+    "metrics",
+    "logging",
+    "prometheus"
   ],
   "license": "Apache-2.0",
   "platforms": [

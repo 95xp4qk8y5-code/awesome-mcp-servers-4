@@ -7,7 +7,9 @@
   "section": "analytics-monitoring",
   "tags": [
     "mcp",
-    "analytics"
+    "web-analytics",
+    "rybbit",
+    "czech"
   ],
   "license": "MIT",
   "platforms": [

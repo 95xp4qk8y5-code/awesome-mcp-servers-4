@@ -8,9 +8,10 @@
   "tags": [
     "mcp",
     "browser-automation",
-    "debugging"
+    "debugging",
+    "performance"
   ],
-  "license": "Apache-2.0",
+  "license": "BSD-3-Clause",
   "platforms": [
     "windows",
     "macos",
