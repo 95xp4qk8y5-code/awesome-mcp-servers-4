@@ -15,7 +15,7 @@ Servers that implement the Model Context Protocol, have a public source reposito
 - [Analytics and monitoring](#analytics-and-monitoring)
 - [Productivity and communication](#productivity-and-communication)
 - [Cloud and infrastructure](#cloud-and-infrastructure)
-- [Other](#other)
+- [Payments and content](#payments-and-content)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -77,9 +77,9 @@ Cloud provider APIs and infrastructure as code.
 - [Open Source MCP Servers for AWS](https://katalog.nks-hub.cz/en/entries/open-source-mcp-servers-for-aws) - Collection of MCP servers from AWS Labs covering AWS documentation, infrastructure as code, cost analysis, databases and other AWS services. · [web](https://awslabs.github.io/mcp/) · [repo](https://github.com/awslabs/mcp) ![stars](https://img.shields.io/github/stars/awslabs/mcp?style=flat)
 - [Terraform MCP Server](https://katalog.nks-hub.cz/en/entries/terraform-mcp-server) - Gives agents Terraform Registry data on providers, modules and policies, plus workspace management in HCP Terraform and Terraform Enterprise. · [web](https://developer.hashicorp.com/terraform/mcp-server) · [repo](https://github.com/hashicorp/terraform-mcp-server) ![stars](https://img.shields.io/github/stars/hashicorp/terraform-mcp-server?style=flat)
 
-## Other
+## Payments and content
 
-Payments, content management and servers that fit no other section.
+Payments and content management systems.
 
 - [NKS-Web MCP](https://katalog.nks-hub.cz/en/entries/nks-web-mcp) - Lets AI assistants manage pages, articles, news, users, redirects and analytics in the NKS-Web CMS across tenants. · [web](https://nks-hub.cz/reference/repo-nksweb-mcp) · [repo](https://github.com/nks-hub/nksweb-mcp) ![stars](https://img.shields.io/github/stars/nks-hub/nksweb-mcp?style=flat)
 - [Stripe MCP Server](https://katalog.nks-hub.cz/en/entries/stripe-mcp-server) - Lets AI agents call the Stripe API to manage customers, products, invoices, payment links and subscriptions and to search Stripe documentation. · [web](https://docs.stripe.com/mcp) · [repo](https://github.com/stripe/ai) ![stars](https://img.shields.io/github/stars/stripe/ai?style=flat)
@@ -93,4 +93,4 @@ Every entry is also published in the [NKS Hub catalog](https://katalog.nks-hub.c
 
 ## License
 
-[CC0 1.0 Universal](LICENSE). The list data is dedicated to the public domain.
+[CC0 1.0 Universal](LICENSE). The list data is dedicated to the public domain. The icons in `icons/` belong to their projects; CC0 does not cover them.
