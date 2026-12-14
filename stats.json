@@ -1,0 +1,102 @@
+{
+  "aws-mcp-servers": {
+    "stars": 10026,
+    "archived": false
+  },
+  "azure-devops-mcp-server": {
+    "stars": 2116,
+    "archived": false
+  },
+  "azure-mcp-server": {
+    "stars": 3941,
+    "archived": false
+  },
+  "chrome-devtools-mcp": {
+    "stars": 63631,
+    "archived": false
+  },
+  "cloudflare-mcp-server": {
+    "stars": 1266,
+    "archived": false
+  },
+  "context7": {
+    "stars": 66410,
+    "archived": false
+  },
+  "docling-mcp": {
+    "stars": 815,
+    "archived": false
+  },
+  "firecrawl-mcp-server": {
+    "stars": 8062,
+    "archived": false
+  },
+  "github-mcp-server": {
+    "stars": 35274,
+    "archived": false
+  },
+  "grafana-mcp-server": {
+    "stars": 3778,
+    "archived": false
+  },
+  "markitdown-mcp": {
+    "stars": 201892,
+    "archived": false
+  },
+  "mcp-toolbox-for-databases": {
+    "stars": 17244,
+    "archived": false
+  },
+  "mongodb-mcp-server": {
+    "stars": 1171,
+    "archived": false
+  },
+  "neon-mcp-server": {
+    "stars": 672,
+    "archived": false
+  },
+  "nks-osticket-mcp": {
+    "stars": 3,
+    "archived": false
+  },
+  "nksweb-mcp": {
+    "stars": 0,
+    "archived": false
+  },
+  "notion-mcp-server": {
+    "stars": 4748,
+    "archived": false
+  },
+  "playwright-mcp": {
+    "stars": 41025,
+    "archived": false
+  },
+  "rybbit-mcp": {
+    "stars": 4,
+    "archived": false
+  },
+  "stripe-mcp-server": {
+    "stars": 2134,
+    "archived": false
+  },
+  "supabase-mcp-server": {
+    "stars": 3057,
+    "archived": false
+  },
+  "terraform-mcp-server": {
+    "stars": 1565,
+    "archived": false
+  },
+  "todoist-mcp-server": {
+    "stars": 569,
+    "archived": false
+  },
+  "victoriametrics-mcp-server": {
+    "stars": 252,
+    "archived": false
+  },
+  "zabbix-mcp": {
+    "stars": 0,
+    "archived": false
+  }
+}
