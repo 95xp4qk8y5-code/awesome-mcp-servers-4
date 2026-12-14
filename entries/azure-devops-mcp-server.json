@@ -5,6 +5,9 @@
   "description": "Lets AI agents work with Azure DevOps projects: repositories, work items, builds, test plans and wikis.",
   "kind": "mcp_server",
   "section": "development",
+  "alsoIn": [
+    "cat_development_delivery"
+  ],
   "tags": [
     "azure",
     "git",

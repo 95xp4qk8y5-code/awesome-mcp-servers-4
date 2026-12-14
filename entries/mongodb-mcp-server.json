@@ -5,6 +5,9 @@
   "description": "Connects AI clients to MongoDB deployments and Atlas clusters to query collections, inspect schemas and manage Atlas resources.",
   "kind": "mcp_server",
   "section": "databases",
+  "alsoIn": [
+    "cat_development_databases"
+  ],
   "tags": [
     "database",
     "mongodb"

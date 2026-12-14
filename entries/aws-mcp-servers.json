@@ -5,6 +5,9 @@
   "description": "Collection of MCP servers from AWS Labs covering AWS documentation, infrastructure as code, cost analysis, databases and other AWS services.",
   "kind": "mcp_server",
   "section": "cloud-infrastructure",
+  "alsoIn": [
+    "cat_development_delivery"
+  ],
   "tags": [
     "aws",
     "cloud",

@@ -5,6 +5,9 @@
   "description": "Converts PDF, Word, Excel, PowerPoint and other files to Markdown for local agents through a single convert_to_markdown tool.",
   "kind": "mcp_server",
   "section": "files-documents",
+  "alsoIn": [
+    "cat_system_tools_files"
+  ],
   "tags": [
     "documents",
     "pdf",

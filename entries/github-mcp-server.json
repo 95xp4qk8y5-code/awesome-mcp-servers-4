@@ -5,6 +5,9 @@
   "description": "Gives AI agents access to GitHub repositories, issues, pull requests, Actions runs and code security alerts through the GitHub API.",
   "kind": "mcp_server",
   "section": "development",
+  "alsoIn": [
+    "cat_development_delivery"
+  ],
   "tags": [
     "github",
     "git",

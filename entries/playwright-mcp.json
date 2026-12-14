@@ -5,6 +5,9 @@
   "description": "Drives a browser through Playwright using accessibility snapshots instead of screenshots, so agents can navigate, click and fill forms.",
   "kind": "mcp_server",
   "section": "browser-web",
+  "alsoIn": [
+    "cat_development_testing"
+  ],
   "tags": [
     "browser-automation",
     "testing"

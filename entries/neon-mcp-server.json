@@ -5,6 +5,9 @@
   "description": "Manages Neon serverless Postgres from an AI client: create projects and branches, run SQL and prepare schema migrations on a temporary branch.",
   "kind": "mcp_server",
   "section": "databases",
+  "alsoIn": [
+    "cat_development_databases"
+  ],
   "tags": [
     "database",
     "postgresql",
