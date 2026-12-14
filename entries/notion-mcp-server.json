@@ -5,6 +5,9 @@
   "description": "Self-hosted server that wraps the Notion API so agents can search, read, create and update pages, databases and comments in a workspace.",
   "kind": "mcp_server",
   "section": "productivity-communication",
+  "alsoIn": [
+    "cat_productivity_notes"
+  ],
   "tags": [
     "notes",
     "documents",

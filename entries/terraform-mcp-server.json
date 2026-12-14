@@ -5,6 +5,9 @@
   "description": "Gives agents Terraform Registry data on providers, modules and policies, plus workspace management in HCP Terraform and Terraform Enterprise.",
   "kind": "mcp_server",
   "section": "cloud-infrastructure",
+  "alsoIn": [
+    "cat_development_delivery"
+  ],
   "tags": [
     "infrastructure-as-code",
     "cloud",

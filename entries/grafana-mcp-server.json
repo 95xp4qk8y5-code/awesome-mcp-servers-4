@@ -5,6 +5,9 @@
   "description": "Gives AI assistants access to a Grafana instance: search dashboards, query Prometheus and Loki datasources, and work with alerts and incidents.",
   "kind": "mcp_server",
   "section": "analytics-monitoring",
+  "alsoIn": [
+    "cat_analytics"
+  ],
   "tags": [
     "monitoring",
     "metrics",

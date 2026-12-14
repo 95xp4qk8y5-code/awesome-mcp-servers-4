@@ -5,6 +5,9 @@
   "description": "Provides tools for converting PDFs and other documents into structured formats with the Docling library and for generating new documents.",
   "kind": "mcp_server",
   "section": "files-documents",
+  "alsoIn": [
+    "cat_system_tools_files"
+  ],
   "tags": [
     "documents",
     "pdf",

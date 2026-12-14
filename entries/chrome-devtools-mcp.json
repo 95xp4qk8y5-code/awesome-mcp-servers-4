@@ -5,6 +5,9 @@
   "description": "Lets coding agents control and inspect a live Chrome browser: record performance traces, read console and network data and take screenshots.",
   "kind": "mcp_server",
   "section": "browser-web",
+  "alsoIn": [
+    "cat_development_testing"
+  ],
   "tags": [
     "browser-automation",
     "debugging",

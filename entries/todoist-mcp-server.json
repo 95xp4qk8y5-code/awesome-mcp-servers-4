@@ -5,6 +5,9 @@
   "description": "Tools that let AI agents read and modify a Todoist account on the user's behalf, usable as an MCP server or imported into other projects.",
   "kind": "mcp_server",
   "section": "productivity-communication",
+  "alsoIn": [
+    "cat_productivity"
+  ],
   "tags": [
     "task-management",
     "typescript"

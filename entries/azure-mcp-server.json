@@ -5,6 +5,9 @@
   "description": "Connects AI agents to Azure services such as Storage, Cosmos DB, Key Vault, Monitor and Azure SQL using your Azure credentials.",
   "kind": "mcp_server",
   "section": "cloud-infrastructure",
+  "alsoIn": [
+    "cat_development_databases"
+  ],
   "tags": [
     "azure",
     "cloud",

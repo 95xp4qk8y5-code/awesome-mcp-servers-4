@@ -5,6 +5,10 @@
   "description": "Read-only access to a VictoriaMetrics instance for querying metrics, exploring labels and cardinality, and testing alerting and recording rules.",
   "kind": "mcp_server",
   "section": "analytics-monitoring",
+  "alsoIn": [
+    "cat_analytics",
+    "cat_development_databases"
+  ],
   "tags": [
     "monitoring",
     "metrics",

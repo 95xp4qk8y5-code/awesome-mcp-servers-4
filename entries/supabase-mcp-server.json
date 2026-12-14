@@ -5,6 +5,9 @@
   "description": "Connects AI assistants to Supabase projects to manage tables, run SQL, apply migrations and fetch project configuration.",
   "kind": "mcp_server",
   "section": "databases",
+  "alsoIn": [
+    "cat_development_databases"
+  ],
   "tags": [
     "database",
     "postgresql",

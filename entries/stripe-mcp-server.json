@@ -5,6 +5,9 @@
   "description": "Lets AI agents call the Stripe API to manage customers, products, invoices, payment links and subscriptions and to search Stripe documentation.",
   "kind": "mcp_server",
   "section": "business-content",
+  "alsoIn": [
+    "cat_commerce"
+  ],
   "tags": [
     "payments",
     "invoicing",

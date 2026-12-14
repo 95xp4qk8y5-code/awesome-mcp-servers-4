@@ -5,6 +5,9 @@
   "description": "Covers the whole Cloudflare API with three tools that let agents search the documentation and API specification and run calls as code.",
   "kind": "mcp_server",
   "section": "cloud-infrastructure",
+  "alsoIn": [
+    "cat_networking"
+  ],
   "tags": [
     "cloudflare",
     "cloud"

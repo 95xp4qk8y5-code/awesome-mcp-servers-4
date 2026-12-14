@@ -5,6 +5,9 @@
   "description": "MCP server from Google that exposes databases such as PostgreSQL, MySQL, BigQuery and Spanner to agents as tools defined in a configuration file.",
   "kind": "mcp_server",
   "section": "databases",
+  "alsoIn": [
+    "cat_development_databases"
+  ],
   "tags": [
     "database",
     "sql",
