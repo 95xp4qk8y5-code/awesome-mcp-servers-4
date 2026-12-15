@@ -6,7 +6,6 @@
   "kind": "mcp_server",
   "section": "productivity-communication",
   "tags": [
-    "mcp",
     "messaging",
     "oauth",
     "self-hosted",
@@ -17,5 +16,8 @@
     "windows",
     "macos",
     "linux"
-  ]
+  ],
+  "mcpEndpoint": "https://agents-chat.com/mcp",
+  "mcpPackage": "npx -y agentschat-mcp@latest",
+  "mcpRelation": "official"
 }
