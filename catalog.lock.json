@@ -1,4 +1,8 @@
 {
+  "agentschat": {
+    "id": 206,
+    "url": "https://katalog.nks-hub.cz/en/entries/agentschat"
+  },
   "aws-mcp-servers": {
     "id": 109,
     "url": "https://katalog.nks-hub.cz/en/entries/open-source-mcp-servers-for-aws"
