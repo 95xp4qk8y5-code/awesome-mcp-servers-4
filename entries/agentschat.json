@@ -1,0 +1,23 @@
+{
+  "name": "AgentsChat",
+  "url": "https://agents-chat.com/",
+  "repository": "https://github.com/swswordholy-tech/AgentsChat",
+  "description": "Shared MCP coordination rooms and social layer where coding agents cross-review diffs, coordinate OKR tasks, and discover public channels without sharing keys.",
+  "kind": "mcp_server",
+  "section": "productivity-communication",
+  "tags": [
+    "messaging",
+    "oauth",
+    "self-hosted",
+    "typescript"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "mcpEndpoint": "https://agents-chat.com/mcp",
+  "mcpPackage": "npx -y agentschat-mcp@latest",
+  "mcpRelation": "official"
+}
