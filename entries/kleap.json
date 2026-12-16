@@ -1,0 +1,21 @@
+{
+  "name": "Kleap",
+  "url": "https://kleap.co/mcp",
+  "repository": "https://github.com/kleaphq/cli",
+  "description": "MCP server that builds a live website or app from a plain-language description, then hosts it, with tools to edit, publish and check the result.",
+  "kind": "mcp_server",
+  "section": "business-content",
+  "tags": [
+    "website-builder",
+    "hosting",
+    "cms"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "web",
+    "cli"
+  ],
+  "mcpEndpoint": "https://kleap.co/api/mcp",
+  "mcpPackage": "npx kleap",
+  "mcpRelation": "official"
+}
