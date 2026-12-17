@@ -1,0 +1,25 @@
+{
+  "name": "Redis MCP Server",
+  "url": "https://redis.io/docs/latest/integrate/redis-mcp/",
+  "repository": "https://github.com/redis/mcp-redis",
+  "description": "Connects AI clients to Redis to read and write strings, hashes, lists, sets, streams and JSON documents, publish messages and run vector search.",
+  "kind": "mcp_server",
+  "section": "databases",
+  "alsoIn": [
+    "cat_development_databases"
+  ],
+  "tags": [
+    "database",
+    "redis",
+    "cache",
+    "search"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "mcpPackage": "uvx --from redis-mcp-server@latest redis-mcp-server",
+  "mcpRelation": "official"
+}
