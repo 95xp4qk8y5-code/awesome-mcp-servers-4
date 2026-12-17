@@ -1,0 +1,24 @@
+{
+  "name": "Magic Hour",
+  "url": "https://magichour.ai/mcp",
+  "repository": "https://github.com/magichourhq/magic-hour-mcp",
+  "description": "OpenAPI-backed MCP server for generating and editing video, images, and audio through the Magic Hour API.",
+  "kind": "mcp_server",
+  "section": "business-content",
+  "alsoIn": [
+    "cat_media_video"
+  ],
+  "tags": [
+    "ai",
+    "video",
+    "images",
+    "audio",
+    "openapi"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "web"
+  ],
+  "mcpEndpoint": "https://mcp.magichour.ai/",
+  "mcpRelation": "official"
+}
