@@ -1,0 +1,18 @@
+{
+  "name": "ClickHouse Loom",
+  "url": "https://loom.clickhouse.com",
+  "repository": "https://github.com/ClickHouse/loom",
+  "description": "Self-hosted memory server for coding agents over MCP that links saved lessons to indexed code and flags them when that code changes.",
+  "kind": "software",
+  "section": "development",
+  "tags": [
+    "mcp",
+    "ai",
+    "knowledge-management",
+    "clickhouse"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "self-hosted"
+  ]
+}
