@@ -2,7 +2,7 @@
 
 > Open-source Model Context Protocol servers, grouped by what they give an AI client access to.
 
-![Entries](https://img.shields.io/badge/entries-27-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-28-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
 
 Servers that implement the Model Context Protocol, have a public source repository under an open-source licence and had a commit in the last 18 months. Reference servers, servers published by the vendor of the service and community servers are all accepted. Not included: closed-source or source-available servers, hosted endpoints without public source, archived repositories, MCP clients, SDKs and frameworks. A repository appears once, so a monorepo is one entry.
 
@@ -81,6 +81,7 @@ Cloud provider APIs and infrastructure as code.
 
 Payments and content management systems.
 
+- [Kleap](https://katalog.nks-hub.cz/en/entries/kleap) - MCP server that builds a live website or app from a plain-language description, then hosts it, with tools to edit, publish and check the result. · [web](https://kleap.co/mcp) · [repo](https://github.com/kleaphq/cli) ![stars](https://img.shields.io/github/stars/kleaphq/cli?style=flat)
 - [NKS-Web MCP](https://katalog.nks-hub.cz/en/entries/nks-web-mcp) - Lets AI assistants manage pages, articles, news, users, redirects and analytics in the NKS-Web CMS across tenants. · [web](https://nks-hub.cz/reference/repo-nksweb-mcp) · [repo](https://github.com/nks-hub/nksweb-mcp) ![stars](https://img.shields.io/github/stars/nks-hub/nksweb-mcp?style=flat)
 - [Stripe MCP Server](https://katalog.nks-hub.cz/en/entries/stripe-mcp-server) - Lets AI agents call the Stripe API to manage customers, products, invoices, payment links and subscriptions and to search Stripe documentation. · [web](https://docs.stripe.com/mcp) · [repo](https://github.com/stripe/ai) ![stars](https://img.shields.io/github/stars/stripe/ai?style=flat)
 
