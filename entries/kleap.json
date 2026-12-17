@@ -16,6 +16,6 @@
     "cli"
   ],
   "mcpEndpoint": "https://kleap.co/api/mcp",
-  "mcpPackage": "npx kleap",
+  "mcpPackage": "npx kleap-cli",
   "mcpRelation": "official"
 }
