@@ -2,7 +2,7 @@
 
 > Open-source Model Context Protocol servers, grouped by what they give an AI client access to.
 
-![Entries](https://img.shields.io/badge/entries-29-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-30-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
 
 Servers that implement the Model Context Protocol, have a public source repository under an open-source licence and had a commit in the last 18 months. Reference servers, servers published by the vendor of the service and community servers are all accepted. Not included: closed-source or source-available servers, hosted endpoints without public source, archived repositories, MCP clients, SDKs and frameworks. A repository appears once, so a monorepo is one entry.
 
@@ -33,6 +33,7 @@ Query and manage relational and document databases.
 - [MCP Toolbox for Databases](https://katalog.nks-hub.cz/en/entries/mcp-toolbox-for-databases) - MCP server from Google that exposes databases such as PostgreSQL, MySQL, BigQuery and Spanner to agents as tools defined in a configuration file. · [web](https://mcp-toolbox.dev/) · [repo](https://github.com/googleapis/mcp-toolbox) ![stars](https://img.shields.io/github/stars/googleapis/mcp-toolbox?style=flat)
 - [MongoDB MCP Server](https://katalog.nks-hub.cz/en/entries/mongodb-mcp-server) - Connects AI clients to MongoDB deployments and Atlas clusters to query collections, inspect schemas and manage Atlas resources. · [web](https://www.mongodb.com/docs/mcp-server/) · [repo](https://github.com/mongodb-js/mongodb-mcp-server) ![stars](https://img.shields.io/github/stars/mongodb-js/mongodb-mcp-server?style=flat)
 - [Neon MCP Server](https://katalog.nks-hub.cz/en/entries/neon-mcp-server) - Manages Neon serverless Postgres from an AI client: create projects and branches, run SQL and prepare schema migrations on a temporary branch. · [web](https://neon.com/docs/ai/neon-mcp-server) · [repo](https://github.com/neondatabase/mcp-server-neon) ![stars](https://img.shields.io/github/stars/neondatabase/mcp-server-neon?style=flat)
+- [Redis MCP Server](https://katalog.nks-hub.cz/en/entries/redis-mcp-server) - Connects AI clients to Redis to read and write strings, hashes, lists, sets, streams and JSON documents, publish messages and run vector search. · [web](https://redis.io/docs/latest/integrate/redis-mcp/) · [repo](https://github.com/redis/mcp-redis) ![stars](https://img.shields.io/github/stars/redis/mcp-redis?style=flat)
 - [Supabase MCP Server](https://katalog.nks-hub.cz/en/entries/supabase-mcp-server) - Connects AI assistants to Supabase projects to manage tables, run SQL, apply migrations and fetch project configuration. · [web](https://supabase.com/docs/guides/ai-tools/mcp) · [repo](https://github.com/supabase/mcp) ![stars](https://img.shields.io/github/stars/supabase/mcp?style=flat)
 
 ## Browser and web

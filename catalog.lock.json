@@ -87,6 +87,10 @@
     "id": 126,
     "url": "https://katalog.nks-hub.cz/en/entries/playwright-mcp"
   },
+  "redis-mcp-server": {
+    "id": 214,
+    "url": "https://katalog.nks-hub.cz/en/entries/redis-mcp-server"
+  },
   "rybbit-mcp": {
     "id": 127,
     "url": "https://katalog.nks-hub.cz/en/entries/rybbit-mcp"
