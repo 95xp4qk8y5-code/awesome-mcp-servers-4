@@ -1,0 +1,24 @@
+{
+  "name": "Fax for Agents",
+  "url": "https://faxforagents.com/mcp/",
+  "repository": "https://github.com/faxforagents/mcp",
+  "description": "Sends and receives faxes for AI agents through the Fax for Agents API, with an exact quote and a person's approval before each fax.",
+  "kind": "mcp_server",
+  "section": "productivity-communication",
+  "tags": [
+    "messaging",
+    "documents",
+    "pdf",
+    "oauth",
+    "typescript"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "mcpEndpoint": "https://mcp.faxforagents.com/mcp/",
+  "mcpPackage": "npx -y faxforagents-mcp",
+  "mcpRelation": "official"
+}
