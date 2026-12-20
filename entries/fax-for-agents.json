@@ -1,6 +1,6 @@
 {
   "name": "Fax for Agents",
-  "url": "https://faxforagents.com/mcp/",
+  "url": "https://faxforagents.com/",
   "repository": "https://github.com/faxforagents/mcp",
   "description": "Sends and receives faxes for AI agents through the Fax for Agents API, with an exact quote and a person's approval before each fax.",
   "kind": "mcp_server",
