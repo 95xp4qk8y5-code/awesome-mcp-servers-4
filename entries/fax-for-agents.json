@@ -6,11 +6,11 @@
   "kind": "mcp_server",
   "section": "productivity-communication",
   "tags": [
+    "fax",
     "messaging",
     "documents",
     "pdf",
-    "oauth",
-    "typescript"
+    "oauth"
   ],
   "license": "MIT",
   "platforms": [
@@ -19,6 +19,6 @@
     "linux"
   ],
   "mcpEndpoint": "https://mcp.faxforagents.com/mcp/",
-  "mcpPackage": "npx -y faxforagents-mcp",
+  "mcpPackage": "npx faxforagents-mcp",
   "mcpRelation": "official"
 }
