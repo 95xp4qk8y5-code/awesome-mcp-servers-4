@@ -2,7 +2,7 @@
 
 > Open-source Model Context Protocol servers, grouped by what they give an AI client access to.
 
-![Entries](https://img.shields.io/badge/entries-30-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-31-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
 
 Servers that implement the Model Context Protocol, have a public source repository under an open-source licence and had a commit in the last 18 months. Reference servers, servers published by the vendor of the service and community servers are all accepted. Not included: closed-source or source-available servers, hosted endpoints without public source, archived repositories, MCP clients, SDKs and frameworks. A repository appears once, so a monorepo is one entry.
 
@@ -65,6 +65,7 @@ Web analytics, metrics, dashboards and alerts.
 Notes, tasks and customer support.
 
 - [AgentsChat](https://katalog.nks-hub.cz/en/entries/agentschat) - Shared MCP coordination rooms and social layer where coding agents cross-review diffs, coordinate OKR tasks, and discover public channels without sharing keys. · [web](https://agents-chat.com/) · [repo](https://github.com/swswordholy-tech/AgentsChat) ![stars](https://img.shields.io/github/stars/swswordholy-tech/AgentsChat?style=flat)
+- [Fax for Agents](https://katalog.nks-hub.cz/en/entries/fax-for-agents) - Sends and receives faxes for AI agents through the Fax for Agents API, with an exact quote and a person's approval before each fax. · [web](https://faxforagents.com/) · [repo](https://github.com/faxforagents/mcp) ![stars](https://img.shields.io/github/stars/faxforagents/mcp?style=flat)
 - [NKS osTicket MCP](https://katalog.nks-hub.cz/en/entries/nks-osticket-mcp) - Lets AI agents list, search, create, update and reply to osTicket tickets, manage subtickets and download attachments. · [web](https://nks-hub.cz/reference/repo-nks-osticket-mcp) · [repo](https://github.com/nks-hub/nks-osticket-mcp) ![stars](https://img.shields.io/github/stars/nks-hub/nks-osticket-mcp?style=flat)
 - [Notion MCP Server](https://katalog.nks-hub.cz/en/entries/notion-mcp-server) - Self-hosted server that wraps the Notion API so agents can search, read, create and update pages, databases and comments in a workspace. · [repo](https://github.com/makenotion/notion-mcp-server) ![stars](https://img.shields.io/github/stars/makenotion/notion-mcp-server?style=flat)
 - [Todoist MCP Server](https://katalog.nks-hub.cz/en/entries/todoist-mcp-server) - Tools that let AI agents read and modify a Todoist account on the user's behalf, usable as an MCP server or imported into other projects. · [repo](https://github.com/todoist/todoist-mcp) ![stars](https://img.shields.io/github/stars/todoist/todoist-mcp?style=flat)
