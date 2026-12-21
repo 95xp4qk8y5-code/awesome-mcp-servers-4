@@ -1,14 +1,13 @@
 {
-  "name": "AxiVault Security & DeFi MCP",
+  "name": "AxiVault Security MCP",
   "url": "https://x402.0xyyf.com/docs",
   "repository": "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit",
-  "description": "MCP server for auditing EVM bytecode, EIP-7702 delegations, MCP tool schemas, package CVEs and x402 DeFi feeds.",
+  "description": "MCP server that disassembles EVM bytecode, scans MCP tool lists for poisoning, checks package versions in OSV and EPSS and inspects x402 payment challenges.",
   "kind": "mcp_server",
   "section": "development",
   "tags": [
     "security",
     "ethereum",
-    "defi",
     "x402"
   ],
   "license": "MIT",
@@ -18,7 +17,6 @@
     "linux",
     "cli"
   ],
-  "mcpEndpoint": "https://x402.0xyyf.com/mcp",
   "mcpPackage": "uvx --from git+https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit axivault-mcp-toolkit",
   "mcpRelation": "official"
 }
